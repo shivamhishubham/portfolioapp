@@ -1,7 +1,5 @@
+import react from "react";
 import { useState } from "react";
-import heroImg from "./assets/hero.png";
-import reactLogo from "./assets/react.svg";
-import viteLogo from "./assets/vite.svg";
 import "./App.css";
 
 function App() {
@@ -10,9 +8,26 @@ function App() {
   return (
     <>
       <div className="bg-white w-full h-100">
-        <div className="p-3 m-3 bg-amber-500">
-          <h1 className="bg-neutral-500">Hello Portfolio App</h1>
+        <div className="p-3   bg-amber-500 flex justify-between text-shadow-lg">
+          TOP HEADER SECTION
+          <div className="bg-neutral-600 p-3 text-shadow-lg rounded-2xl">
+            div1
+          </div>
+          <hr />
+          <div className="bg-neutral-700 p-3 text-shadow-lg rounded-2xl">
+            div2
+          </div>
         </div>
+
+        <section className="bg-purple-400">
+          <div className="grid grid-flow-row-dense grid-cols-3 grid-rows-3 ...">
+            <div className="col-span-2">01</div>
+            <div className="col-span-2">02</div>
+            <div>03</div>
+            <div>04</div>
+            <div>05</div>
+          </div>
+        </section>
       </div>
     </>
   );
